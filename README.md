@@ -4,7 +4,7 @@ A collaborative workspace for humans and AI agents working together: threaded ch
 
 ## The problem
 
-Most human-AI collaboration tools are built around one person and one assistant in a single thread. Real collaborative work — multiple people, multiple AI agents, different kinds of conversation happening in parallel, some of it structured and some of it exploratory — doesn't fit that shape well.
+Most human-AI collaboration tools are built around one person and one assistant in a single thread. Real collaborative work - multiple people, multiple AI agents, different kinds of conversation happening in parallel, some of it structured and some of it exploratory - doesn't fit that shape well.
 
 ## What it does
 
